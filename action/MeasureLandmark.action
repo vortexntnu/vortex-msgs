@@ -1,0 +1,17 @@
+# Measure one landmark from fresh detections while the vehicle holds still,
+# and publish it as a fixed frame in odom. 0 or "" uses the server's default.
+string class_name   # a landmark_server class, or slalom_row
+string out_frame    # default <class_name>/measured
+float64 duration_s
+float64 max_range_m
+int32 min_hits
+float64 max_spread_m
+string fallback_from  # copied to out_frame if the measurement fails
+---
+bool success
+bool used_fallback
+int32 hits
+float64 spread_m
+string message
+---
+int32 hits

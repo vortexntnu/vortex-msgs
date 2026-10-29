@@ -1,0 +1,5 @@
+# Drops the stored detections and landmarks of a class, "" for all.
+string class_name
+---
+bool success
+string message

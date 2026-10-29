@@ -78,6 +78,7 @@ set(srv_files
   "srv/GetCourse.srv"
   "srv/SetCourse.srv"
   "srv/SetPremap.srv"
+  "srv/ResetLandmarks.srv"
 )
 
 set(action_files
@@ -95,6 +96,7 @@ set(action_files
   "action/LandmarkPolling.action"
   "action/LOSWaypoint.action"
   "action/CollectBearingDirection.action"
+  "action/MeasureLandmark.action"
 )
 
 # Generate ROS 2 message interfaces
