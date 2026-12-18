@@ -51,6 +51,7 @@ set(msg_files
   "msg/SonarInfo.msg"
   "msg/NorbitSonarInfo.msg"
   "msg/OperationMode.msg"
+  "msg/VerticalHold.msg"
   "msg/Vector3Array.msg"
   "msg/BearingMeasurement.msg"
   "msg/BearingMeasurementArray.msg"
@@ -64,6 +65,7 @@ set(srv_files
   "srv/ToggleKillswitch.srv"
   "srv/SetLosMode.srv"
   "srv/GetOperationMode.srv"
+  "srv/SetVerticalHold.srv"
   "srv/SendPose.srv"
 )
 

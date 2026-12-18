@@ -1,0 +1,11 @@
+# hold_type uses the VerticalHold constants (OFF, DEPTH, ALTITUDE).
+vortex_msgs/VerticalHold requested_vertical_hold
+
+# true: hold the depth or altitude the drone has right now,
+bool capture_current true
+
+---
+#response
+vortex_msgs/VerticalHold current_vertical_hold
+bool success
+string message
